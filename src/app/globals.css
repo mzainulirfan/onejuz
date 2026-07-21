@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  /* Palet sesuai getdesain: warm ivory + emerald */
+  --background: #faf9f6;
+  --foreground: #171717;
+  --emerald-dark: #064e3b;
+  --emerald: #047857;
+  --emerald-medium: #059669;
+  --emerald-soft: #d1fae5;
+  --soft-green-bg: #f0fdf4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-emerald-dark: var(--emerald-dark);
+  --color-emerald-brand: var(--emerald);
+  --color-emerald-medium: var(--emerald-medium);
+  --color-emerald-soft: var(--emerald-soft);
+  --color-soft-green: var(--soft-green-bg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-arabic: var(--font-amiri);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
